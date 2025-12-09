@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Final</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button class="btn-access" onclick="toggleAccessibility()">
+        <i class="fas fa-universal-access"></i> Accesibilidad
+    </button>
+
+    <div class="app-container">
+        
+        <div class="sidebar" id="sidebar" style="display:none;">
+            <div id="timer-container">
+                <i class="fas fa-clock"></i> <span id="timer">45:00</span>
+            </div>
+
+            <h2>Navegación</h2>
+            <div class="legend-container">
+                <div class="legend-item">
+                    <span class="legend-box answ"></span> <span>Respondida</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-box unansw"></span> <span>Sin responder</span>
+                </div>
+            </div>
+            
+            <div class="question-grid" id="nav-grid">
+                </div>
+        </div>
+
+        <div class="main-content">
+            
+            <div id="start-screen" class="container-box screen active">
+                <div class="login-box">
+                    <h1 style="color:var(--primary)">Test Final</h1>
+                    <p>Introduce tus datos para comenzar. Tienes <b>45 minutos</b> para responder <b>40 preguntas</b>.</p>
+                    <p style="font-size:0.9rem; color:#666;">(Máximo 2 intentos)</p>
+                    <div class="input-group">
+                        <input type="text" id="username" placeholder="Nombre Completo" required>
+                    </div>
+                    <button class="btn-next" style="width:100%" onclick="checkAccessAndStart()">Comenzar Test</button>
+                    <p id="access-msg" style="color:#d32f2f; display:none; margin-top:10px; font-weight:bold;"></p>
+                </div>
+            </div>
+
+            <div id="quiz-screen" class="container-box screen">
+                <div id="quiz-content">
+                    </div>
+
+                <div class="pagination-controls">
+                    <button class="btn-prev" id="btn-prev" onclick="changePage(-1)">Anterior</button>
+                    <span id="page-indicator" style="align-self:center; font-weight:bold;">Página 1</span>
+                    <button class="btn-next" id="btn-next" onclick="changePage(1)">Siguiente</button>
+                    <button class="btn-finish" id="btn-finish" onclick="finishQuiz()" style="display:none;">Finalizar Test</button>
+                </div>
+            </div>
+
+            <div id="loading-screen" class="container-box screen" style="text-align:center;">
+                <h2>Procesando respuestas...</h2>
+                <p>Por favor, no cierres la ventana.</p>
+                <i class="fas fa-spinner fa-spin fa-3x" style="color:var(--accent)"></i>
+            </div>
+
+            <div id="result-screen" class="container-box screen">
+                <h1 style="text-align:center; color:var(--primary)">Resultados</h1>
+                <div id="score-box" style="text-align:center; font-size:2rem; margin:20px 0;"></div>
+                <div id="review-container"></div>
+                <button onclick="location.reload()" style="background-color:#666; color:white; margin-top:20px;">Volver al inicio</button>
+            </div>
+
+            <div class="footer">
+                <span>Aplicación creada por <strong>Elena Plaza Moreno</strong> - Urgencias y Emergencias®</span>
+                <span class="footer-divider">|</span>
+                <span><a href="https://www.urgenciasyemergen.com" target="_blank">www.urgenciasyemergen.com</a></span>
+                <span class="footer-divider">|</span>
+                <span>© 2025 Todos los derechos reservados</span>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,503 @@
+[
+    {
+        "q": "¿Cuál de las siguientes características es imprescindible para considerar que una onda P procede del nodo sinusal?",
+        "options": ["Onda P de morfología bifásica en V1.", "Onda P negativa en DII.", "Onda P seguida de complejo QRS con PR constante.", "Onda P precedida por onda U."],
+        "correct": 2,
+        "feedbackPos": "Correcto. El ritmo sinusal implica que cada onda P sea seguida de un QRS, con intervalo PR constante.",
+        "feedbackNeg": "Incorrecto. La onda P negativa en DII no es típica del nodo sinusal. La opción correcta era la c)."
+    },
+    {
+        "q": "¿Qué tipo de arritmia se sospecha cuando el intervalo PR es menor de 120 ms?",
+        "options": ["Bloqueo AV de primer grado.", "Fibrilación auricular.", "Presencia de una vía accesoria.", "Bradicardia sinusal."],
+        "correct": 2,
+        "feedbackPos": "Correcto. Un PR corto sugiere que el impulso no se detiene en el nodo AV y usa una vía accesoria.",
+        "feedbackNeg": "No es correcto. Un bloqueo AV alarga el PR, no lo acorta. La respuesta adecuada era la c)."
+    },
+    {
+        "q": "¿Cuál es la velocidad estándar de impresión de un electrocardiograma en condiciones normales?",
+        "options": ["50 mm/s", "10 mm/s", "25 mm/s", "5 mm/s"],
+        "correct": 2,
+        "feedbackPos": "Correcto. La velocidad estándar es de 25 mm/s, lo que permite calcular tiempo y frecuencia con precisión.",
+        "feedbackNeg": "Incorrecto. La velocidad estándar no es 50 mm/s salvo modificación específica. La correcta era la c)."
+    },
+    {
+        "q": "¿Qué característica distingue electrocardiográficamente a una taquiarritmia supraventricular?",
+        "options": ["Presencia de ondas delta.", "QRS menor de 120 ms.", "Ausencia de onda T.", "Onda P negativa en todas las derivaciones."],
+        "correct": 1,
+        "feedbackPos": "Correcto. Las taquiarritmias supraventriculares tienen QRS estrecho, generalmente <120 ms.",
+        "feedbackNeg": "Incorrecto. Las ondas delta son propias del síndrome de WPW. La opción correcta era la b)."
+    },
+    {
+        "q": "¿Cuál de los siguientes hallazgos justificaría la realización de derivaciones derechas adicionales?",
+        "options": ["Inversión de la onda T en V1.", "Elevación del ST en II, III y aVF.", "Bradicardia sinusal.", "Bloqueo completo de rama izquierda."],
+        "correct": 1,
+        "feedbackPos": "Correcto. Esta elevación sugiere infarto inferior, que podría acompañarse de afectación del VD.",
+        "feedbackNeg": "No es correcto. La inversión aislada de T en V1 no lo justifica. La correcta era la b)."
+    },
+    {
+        "q": "¿Qué significa que un electrodo registre una onda negativa en el ECG?",
+        "options": ["Que el corazón está en asistolia.", "Que el impulso eléctrico se acerca al electrodo.", "Que no hay actividad eléctrica.", "Que el impulso eléctrico se aleja del electrodo."],
+        "correct": 3,
+        "feedbackPos": "Correcto. Las ondas negativas reflejan un vector que se aleja del electrodo explorador.",
+        "feedbackNeg": "Incorrecto. El impulso que se acerca produce ondas positivas, no negativas. La correcta era la d)."
+    },
+    {
+        "q": "¿Cuál es la consecuencia más inmediata de una mala colocación de electrodos precordiales en el ECG?",
+        "options": ["Elevación falsa del segmento ST.", "Asistolia aparente.", "Ondas P ausentes.", "Bloqueo AV simulado."],
+        "correct": 0,
+        "feedbackPos": "Correcto. Un mal posicionamiento puede simular elevaciones que no corresponden a un IAM.",
+        "feedbackNeg": "Incorrecto. Aunque la asistolia es una línea plana, no suele deberse a error de colocación. La correcta era la a)."
+    },
+    {
+        "q": "¿Qué indica una onda Q ancha y profunda en derivaciones contiguas en un paciente con dolor torácico?",
+        "options": ["Bloqueo auriculoventricular.", "Necrosis miocárdica.", "Taquicardia paroxística.", "Isquemia subendocárdica."],
+        "correct": 1,
+        "feedbackPos": "Correcto. Un complejo QS sugiere una zona necrótica que no conduce electricidad.",
+        "feedbackNeg": "Incorrecto. El complejo QS no se asocia a bloqueo AV ni isquemia subendocárdica. La respuesta era la b)."
+    },
+    {
+        "q": "¿Cuál es la alteración electrocardiográfica típica del síndrome de Brugada?",
+        "options": ["Onda T positiva en aVR.", "Elevación del ST en V1-V2 con morfología en “silla de montar o aleta de tiburón”.", "Onda Q patológica en DIII.", "Inversión de la onda U."],
+        "correct": 1,
+        "feedbackPos": "Correcto. Es la morfología típica de Brugada, que predispone a muerte súbita.",
+        "feedbackNeg": "No es correcto. La inversión de onda U no es característica del síndrome de Brugada. La correcta era la b)."
+    },
+    {
+        "q": "En un ECG con velocidad de impresión aumentada a 50 mm/s, ¿qué efecto se observará en el trazado?",
+        "options": ["Ondas más bajas.", "Ritmo aparente más lento.", "Intervalos más cortos.", "Ausencia de complejo QRS."],
+        "correct": 1,
+        "feedbackPos": "Correcto. Al imprimirse el ECG más lento, las ondas quedan más separadas, simulando una menor frecuencia.",
+        "feedbackNeg": "Incorrecto. La velocidad no altera la amplitud de las ondas, sino la separación entre ellas. La opción correcta era la b)."
+    },
+    {
+        "q": "¿Cuál es el rango de duración normal del intervalo QT en un ECG con frecuencia cardíaca normal?",
+        "options": ["0,08 a 0,12 segundos", "0,12 a 0,20 segundos", "0,32 a 0,40 segundos", "0,44 a 0,56 segundos"],
+        "correct": 2,
+        "feedbackPos": "Correcto. Ese es el rango de duración normal del intervalo QT en condiciones basales.",
+        "feedbackNeg": "Incorrecto. El intervalo QT no es tan corto ni tan largo como esas opciones. La correcta era la c)."
+    },
+    {
+        "q": "¿Por qué se modifica la velocidad de impresión del ECG a 50 mm/s en algunos casos clínicos?",
+        "options": ["Para reducir el voltaje de las ondas.", "Para visualizar con más claridad ondas muy juntas.", "Para acortar la duración del examen.", "Para detectar más fácilmente bradicardias."],
+        "correct": 1,
+        "feedbackPos": "Correcto. Aumentar la velocidad permite 'separar' visualmente ondas superpuestas, especialmente en taquicardias.",
+        "feedbackNeg": "Incorrecto. La velocidad no afecta al voltaje ni acorta la duración del examen. La opción correcta era la b)."
+    },
+    {
+        "q": "Un paciente presenta una elevación de ST en V3 y V4. ¿Qué cara del corazón se encuentra más probablemente afectada?",
+        "options": ["Lateral alta", "Anterior", "Inferior", "Septal"],
+        "correct": 1,
+        "feedbackPos": "Correcto. La afectación de V2 a V5 indica un infarto anterior.",
+        "feedbackNeg": "Incorrecto. V2 a V5 no exploran ni la cara lateral alta ni la inferior. La correcta era la b)."
+    },
+    {
+        "q": "Un paciente muestra complejos QRS de menos de 5 mm en todas las derivaciones. ¿Cuál de las siguientes hipótesis es la más razonable?",
+        "options": ["Hipertrofia ventricular izquierda.", "Colocación invertida de cables.", "Taponamiento cardíaco o amiloidosis.", "Bloqueo AV de segundo grado."],
+        "correct": 2,
+        "feedbackPos": "Correcto. Un voltaje globalmente bajo puede indicar enfermedades que reducen la conducción eléctrica, como taponamiento o infiltración.",
+        "feedbackNeg": "Incorrecto. La hipertrofia produce ondas grandes, no pequeñas. La correcta era la c)."
+    },
+    {
+        "q": "Se registra un ECG con QRS ancho y taquicardia en un paciente inestable. ¿Qué intervención es prioritariamente indicada?",
+        "options": ["Amiodarona en perfusión continua", "Cardioversión eléctrica sincronizada", "Marcapasos transcutáneo", "Administrar adrenalina"],
+        "correct": 1,
+        "feedbackPos": "Correcto. En casos de taquiarritmias con inestabilidad, la cardioversión eléctrica sincronizada es el tratamiento de elección.",
+        "feedbackNeg": "Incorrecto. La amiodarona puede usarse, pero no en prioridad ante inestabilidad. La correcta era la b)."
+    },
+    {
+        "q": "¿Cuál es la principal función del nodo AV en la conducción eléctrica del corazón?",
+        "options": ["Generar impulsos eléctricos a 100 lpm.", "Actuar como marcapasos principal del corazón.", "Retrasar ligeramente la conducción auriculoventricular.", "Conducir impulsos al sistema nervioso central."],
+        "correct": 2,
+        "feedbackPos": "Correcto. El nodo AV genera un retraso fisiológico para asegurar el llenado ventricular.",
+        "feedbackNeg": "Incorrecto. El nodo AV no genera impulsos principales ni tiene conexión directa con el SNC. La correcta era la c)."
+    },
+    {
+        "q": "¿Por qué la derivación II es la más adecuada para las tiras de ritmo en monitorización continua?",
+        "options": ["Porque explora el plano horizontal del corazón.", "Porque observa el vector cardíaco directamente en sentido opuesto.", "Porque es la que mejor visualiza las ondas P y la actividad eléctrica positiva.", "Porque es la única derivación que registra complejos QRS."],
+        "correct": 2,
+        "feedbackPos": "Correcto. La derivación II capta bien las ondas P por estar alineada con el vector del impulso eléctrico.",
+        "feedbackNeg": "Incorrecto. Todas las derivaciones registran QRS, pero la II permite mejor análisis del ritmo. La respuesta era la c)."
+    },
+    {
+        "q": "Si un paciente tiene signos de inestabilidad y una bradiarritmia con QRS estrecho, ¿cuál es el primer fármaco que debe administrarse?",
+        "options": ["Atropina", "Amiodarona", "Adrenalina", "Lidocaína"],
+        "correct": 0,
+        "feedbackPos": "Correcto. La atropina es el tratamiento de elección inicial para bradiarritmias inestables.",
+        "feedbackNeg": "Incorrecto. La amiodarona es antiarrítmico para taquiarritmias, no bradiarritmias. La correcta era la a)."
+    },
+    {
+        "q": "Un ECG muestra una onda P negativa en aVR, positiva en II, III y aVF, y cada P seguida de QRS. ¿Qué ritmo se está observando?",
+        "options": ["Fibrilación auricular", "Ritmo sinusal", "Flutter auricular", "Ritmo nodal"],
+        "correct": 1,
+        "feedbackPos": "Correcto. Esa configuración de onda P con relación estable al QRS es característica del ritmo sinusal.",
+        "feedbackNeg": "Incorrecto. El flutter muestra ondas en “dientes de sierra”, y la FA no tiene P visible. La correcta era la b)."
+    },
+    {
+        "q": "Si se desea diseñar un protocolo de monitorización para detectar precocemente un infarto posterior, ¿qué cambio sería necesario implementar respecto al ECG estándar?",
+        "options": ["Aumentar la velocidad de impresión a 75 mm/s", "Añadir derivaciones posteriores: V7, V8 y V9", "Utilizar solo derivaciones del plano frontal", "Intercambiar los cables de V1 y V6"],
+        "correct": 1,
+        "feedbackPos": "Correcto. La cara posterior no se observa en el ECG estándar; es necesario colocar derivaciones específicas.",
+        "feedbackNeg": "Incorrecto. Cambiar cables puede producir errores, no mejorar el diagnóstico. La correcta era la b)."
+    },
+    {
+        "q": "¿Cuál es la principal característica morfológica de la onda T normal en el electrocardiograma?",
+        "options": ["Negativa y simétrica", "Positiva, redondeada y asimétrica", "Bipolar con eje vertical", "Negativa y puntiaguda"],
+        "correct": 1,
+        "feedbackPos": "Correcto. La onda T refleja la repolarización ventricular y debe ser positiva y asimétrica.",
+        "feedbackNeg": "Incorrecto. Una onda T negativa o puntiaguda puede indicar patología. La correcta era la b)."
+    },
+    {
+        "q": "Se observa un intervalo PR constante y mayor de 0.20 s. ¿Cuál es el diagnóstico más probable?",
+        "options": ["Bloqueo AV de primer grado", "Bloqueo AV de segundo grado tipo Mobitz I", "Bradicardia sinusal", "Fibrilación auricular"],
+        "correct": 0,
+        "feedbackPos": "Correcto. Un PR mayor a 200 ms con conducción constante es diagnóstico de primer grado.",
+        "feedbackNeg": "Incorrecto. Mobitz I presenta PR progresivo, no constante. La opción correcta era la a)."
+    },
+    {
+        "q": "¿Cuál de los siguientes hallazgos electrocardiográficos sugiere un síndrome de QT largo adquirido?",
+        "options": ["Intervalo QTc > 500 ms con T invertida", "QRS estrecho con bradicardia", "PR corto con QRS delta", "Complejo QS en V6"],
+        "correct": 0,
+        "feedbackPos": "Correcto. Un QTc prolongado, especialmente con T invertida, es típico del QT largo adquirido.",
+        "feedbackNeg": "Incorrecto. El QRS delta indica una vía accesoria. La respuesta adecuada era la a)."
+    },
+    {
+        "q": "Al interpretar un ECG, observas inversión de onda T en V1, aVL y III. El paciente está asintomático. ¿Qué harías?",
+        "options": ["Iniciar tratamiento antiarrítmico inmediato", "Considerarlo hallazgo normal si no hay clínica", "Solicitar una angiografía urgente", "Administrar nitroglicerina sublingual"],
+        "correct": 1,
+        "feedbackPos": "Correcto. La inversión aislada en esas derivaciones puede ser un hallazgo normal en ausencia de síntomas.",
+        "feedbackNeg": "Incorrecto. No siempre indica patología. La correcta era la b)."
+    },
+    {
+        "q": "¿Qué representa el complejo QRS en el electrocardiograma?",
+        "options": ["Repolarización auricular", "Despolarización auricular", "Despolarización ventricular", "Repolarización ventricular"],
+        "correct": 2,
+        "feedbackPos": "Correcto. El QRS representa la activación eléctrica de los ventrículos.",
+        "feedbackNeg": "Incorrecto. La repolarización ventricular corresponde a la onda T. La correcta era la c)."
+    },
+    {
+        "q": "¿Por qué una onda P debe ser negativa en aVR si el impulso procede del nodo sinusal?",
+        "options": ["Porque aVR siempre muestra ondas invertidas por configuración del eje", "Porque el nodo AV es quien genera esa onda", "Porque es patológico tener P negativa en aVR", "Porque indica un origen ventricular"],
+        "correct": 0,
+        "feedbackPos": "Correcto. El electrodo de aVR 've' la electricidad alejarse del nodo sinusal, generando una onda negativa.",
+        "feedbackNeg": "Incorrecto. La onda P negativa en aVR es completamente normal. La correcta era la a)."
+    },
+    {
+        "q": "Respecto a la repolarización y despolarización, indique la correcta:",
+        "options": ["La repolarización coincide con la onda QRS y la despolarización con la onda T", "La repolarización coincide con la relajación y la despolarización con la contracción.", "La despolarización coincide con la onda P y la repolarización con la onda T", "La despolarización hace que se contraiga la aurícula y la repolarización el ventrículo."],
+        "correct": 1,
+        "feedbackPos": "Correcto. La despolarización es el paso de la electricidad por las cámaras cardiacas que hace que estas se contraigan. La repolarización es la relajación de las células que hace que las cámaras del corazón se relajen.",
+        "feedbackNeg": "Incorrecto. La correcta era la b."
+    },
+    {
+        "q": "En un ECG se observa que todas las ondas son positivas en aVR. ¿Qué sospecha debe considerarse?",
+        "options": ["Isquemia silente", "Hipertrofia biventricular", "Dextrocardia o inversión de cables", "Bradicardia sinusal"],
+        "correct": 2,
+        "feedbackPos": "Correcto. Las ondas positivas en aVR sugieren error de colocación o alteración anatómica.",
+        "feedbackNeg": "Incorrecto. La inversión global de polaridad no es compatible con bradicardia sinusal. La correcta era la c)."
+    },
+    {
+        "q": "En un paciente con sospecha de infarto inferior, ¿qué observación en el ECG justificaría la realización de derivaciones derechas?",
+        "options": ["Onda T invertida en DI", "Elevación de ST mayor en III que en II", "QRS ancho en todas las derivaciones", "Bradicardia sinusal con onda U prominente"],
+        "correct": 1,
+        "feedbackPos": "Correcto. Este patrón sugiere afectación de la coronaria derecha, lo que puede implicar compromiso del ventrículo derecho.",
+        "feedbackNeg": "Incorrecto. Las ondas U prominentes se asocian a trastornos iónicos, no a infarto inferior. La correcta era la b)."
+    },
+    {
+        "q": "¿Cuál de los siguientes patrones electrocardiográficos indica riesgo de Torsades de Pointes?",
+        "options": ["Onda delta con PR corto", "QRS estrecho con taquicardia", "QTc prolongado >500 ms", "Elevación de ST en aVR"],
+        "correct": 2,
+        "feedbackPos": "Correcto. Un QT prolongado predispone a arritmias ventriculares malignas como Torsades de Pointes.",
+        "feedbackNeg": "Incorrecto. La onda delta indica una vía accesoria, no riesgo de Torsades. La opción correcta era la c)."
+    },
+    {
+        "q": "Tienes un ECG con inversión de cables entre brazo derecho e izquierdo. ¿Qué hallazgo esperas encontrar?",
+        "options": ["Complejos QS en precordiales", "Ondas P negativas en II, III y aVF", "Ondas P positivas en aVR", "Ausencia de onda T"],
+        "correct": 2,
+        "feedbackPos": "Correcto. La inversión de cables entre brazos genera un patrón espejo con P, QRS y T positivas en aVR.",
+        "feedbackNeg": "Incorrecto. La inversión no borra la onda T ni genera QS en precordiales. La correcta era la c)."
+    },
+    {
+        "q": "¿Qué propiedad electrofisiológica permite a las células cardíacas autoestimularse sin impulso externo?",
+        "options": ["Dromotropismo", "Inotropismo", "Batmotropismo", "Cronotropismo"],
+        "correct": 3,
+        "feedbackPos": "Correcto. El cronotropismo o automatismo es la capacidad de generar impulsos espontáneamente.",
+        "feedbackNeg": "Incorrecto. El dromotropismo se refiere a la conducción, no a la autoestimulación. La correcta era la d)."
+    },
+    {
+        "q": "¿Cuáles fueron las primeras derivaciones que se descubrieron?",
+        "options": ["I, II y III", "aVR, aVL y aVF.", "De V1 a V6"],
+        "correct": 0,
+        "feedbackPos": "Correcto. Las derivaciones I, II y III fueron las primeras derivaciones inventadas, por Einthoven.",
+        "feedbackNeg": "Incorrecto. Las derivaciones I, II y III fueron las primeras derivaciones inventadas, por Einthoven"
+    },
+    {
+        "q": "Tienes un ECG de un paciente con disnea súbita. Se observan taquicardia, eje derecho y patrón S1Q3T3. ¿Qué patología debes sospechar?",
+        "options": ["Isquemia subendocárdica", "Bloqueo AV completo", "Tromboembolismo pulmonar", "Hipocalcemia"],
+        "correct": 2,
+        "feedbackPos": "Correcto. El patrón S1Q3T3 junto con clínica respiratoria súbita es típico de tromboembolismo pulmonar.",
+        "feedbackNeg": "Incorrecto. Ese patrón no es compatible con hipocalcemia ni bloqueo AV. La correcta era la c)."
+    },
+    {
+        "q": "En un paciente con síndrome de Brugada tipo 1, ¿qué cambios esperas en el ECG?",
+        "options": ["QRS estrecho con onda delta", "ST elevado en V1-V2 con morfología en 'cúpula y silla de montar'", "Inversión profunda de la onda T en aVR", "Bloqueo de rama izquierda completo"],
+        "correct": 1,
+        "feedbackPos": "Correcto. Este patrón es característico del tipo 1 de Brugada y tiene riesgo de muerte súbita.",
+        "feedbackNeg": "Incorrecto. Las otras opciones no describen el patrón específico del síndrome de Brugada. La correcta era la b)."
+    },
+    {
+        "q": "¿Qué estructura genera normalmente el impulso eléctrico inicial en el corazón?",
+        "options": ["Nodo AV", "Fibras de Purkinje", "Nodo sinusal", "Haz de His"],
+        "correct": 2,
+        "feedbackPos": "Correcto. El nodo sinusal, ubicado en la aurícula derecha, actúa como el marcapasos fisiológico del corazón.",
+        "feedbackNeg": "Incorrecto. El nodo AV solo transmite, no inicia el impulso. La respuesta correcta era la c)."
+    },
+    {
+        "q": "¿Cuál es el propósito del retraso fisiológico en el nodo AV durante la conducción cardíaca?",
+        "options": ["Permitir la repolarización auricular", "Facilitar el cierre de las válvulas", "Asegurar el llenado completo de los ventrículos", "Activar las fibras de Purkinje"],
+        "correct": 2,
+        "feedbackPos": "Correcto. El retraso permite que las aurículas se contraigan completamente antes de que los ventrículos lo hagan.",
+        "feedbackNeg": "Incorrecto. El objetivo del nodo AV no es el cierre valvular. La correcta era la c)."
+    },
+    {
+        "q": "Ante un paciente con dolor torácico y descenso del segmento ST en V1-V3, ¿qué deberías hacer?",
+        "options": ["Administrar betabloqueantes inmediatamente", "Confirmar la sospecha con derivaciones posteriores", "Solicitar una radiografía de tórax", "Repetir el ECG en 24 horas"],
+        "correct": 1,
+        "feedbackPos": "Correcto. El descenso de ST en V1-V3 puede reflejar un infarto posterior, y deben realizarse V7-V9.",
+        "feedbackNeg": "Incorrecto. La radiografía no confirmará un IAM posterior. La correcta era la b)."
+    },
+    {
+        "q": "Un ECG muestra ondas P presentes pero no todas son seguidas de QRS. El PR es constante en los complejos conducidos. ¿Qué tipo de bloqueo se observa?",
+        "options": ["Bloqueo AV de primer grado", "Bloqueo AV de segundo grado tipo II", "Bloqueo AV de segundo grado tipo I", "Bloqueo completo de rama izquierda"],
+        "correct": 1,
+        "feedbackPos": "Correcto. En el tipo II (Mobitz II) hay pérdidas de conducción sin alargamiento progresivo del PR.",
+        "feedbackNeg": "Incorrecto. El tipo I muestra PR progresivamente creciente, lo cual no se da aquí. La correcta era la b)."
+    },
+    {
+        "q": "Un paciente con infarto inferior confirmado presenta hipotensión marcada tras administración de nitroglicerina. ¿Cuál fue el posible error?",
+        "options": ["No administrar morfina previamente", "No confirmar afectación del ventrículo derecho", "Administrar aspirina demasiado tarde", "Usar ECG a 50 mm/s"],
+        "correct": 1,
+        "feedbackPos": "Correcto. La NTG puede empeorar la hipotensión en infartos de VD, por eso deben valorarse con V3R-V4R.",
+        "feedbackNeg": "Incorrecto. La morfina no influye directamente en la tensión arterial. La respuesta correcta era la b)."
+    },
+    {
+        "q": "¿Qué significa que el eje eléctrico del corazón esté desviado a la izquierda?",
+        "options": ["Que hay conducción retrógrada", "Que el impulso eléctrico se aleja de las precordiales", "Que predomina la actividad del ventrículo derecho", "Que el vector del QRS apunta hacia DI"],
+        "correct": 3,
+        "feedbackPos": "Correcto. Una desviación izquierda implica que el vector de despolarización se orienta hacia el lado izquierdo del corazón.",
+        "feedbackNeg": "Incorrecto. El predominio del ventrículo derecho se asocia con desviación a la derecha. La correcta era la d)."
+    },
+    {
+        "q": "¿Qué indica un segmento ST descendido >1 mm en al menos dos derivaciones contiguas?",
+        "options": ["Normalidad en paciente deportista", "Isquemia subendocárdica", "Sobrecarga auricular izquierda", "Hipocalemia severa"],
+        "correct": 1,
+        "feedbackPos": "Correcto. El descenso del ST sugiere sufrimiento isquémico en la capa subendocárdica.",
+        "feedbackNeg": "Incorrecto. La hipocalemia afecta la onda T, no el segmento ST. La correcta era la b)."
+    },
+    {
+        "q": "Estás diseñando una guía de interpretación para enfermería crítica. ¿Qué punto es clave incluir para evitar errores con el electrodo aVR?",
+        "options": ["Confirmar que el ritmo es siempre regular", "Verificar que todas las ondas en aVR son negativas", "Colocar derivaciones posteriores de rutina", "Medir el QT siempre en aVR"],
+        "correct": 1,
+        "feedbackPos": "Correcto. aVR debe mostrar ondas negativas. Si son positivas, puede indicar inversión de cables o dextrocardia.",
+        "feedbackNeg": "Incorrecto. El QT se mide mejor en II, V5 o V6. La correcta era la b)."
+    },
+    {
+        "q": "A una velocidad estándar de 25 mm/s, ¿cuánto tiempo representa un pequeño cuadrado (1 mm) en el papel del ECG?",
+        "options": ["0,01 s", "0,02 s", "0,04 s", "0,1 s"],
+        "correct": 2,
+        "feedbackPos": "Correcto. Cada milímetro equivale a 0,04 segundos a velocidad estándar de 25 mm/s.",
+        "feedbackNeg": "Incorrecto. La equivalencia correcta es 1 mm = 0,04 s. La opción correcta era la c)."
+    },
+    {
+        "q": "La taquicardia intranodal se da en:",
+        "options": ["el nodo sinusal.", "el nodo AV.", "La rama derecha del Haz de His.", "La rama izquierda del Haz de His."],
+        "correct": 1,
+        "feedbackPos": "Correcto. La taquicardia intranodal se refiere a un tipo de arritmia en el que el circuito eléctrico se queda dando vueltas dentro del nodo auriculo ventricular.",
+        "feedbackNeg": "Incorrecto. La taquicardia intranodal se refiere a un tipo de arritmia en el que el circuito eléctrico se queda dando vueltas dentro del nodo auriculo ventricular."
+    },
+    {
+        "q": "Si entre dos complejos QRS hay 4 cuadros grandes, ¿cuál es la frecuencia cardíaca estimada?",
+        "options": ["75 lpm", "100 lpm", "60 lpm", "150 lpm"],
+        "correct": 0,
+        "feedbackPos": "Correcto. Con 4 cuadros grandes entre QRS, la frecuencia se estima en 300/4 = 75 lpm.",
+        "feedbackNeg": "Incorrecto. Se utiliza la fórmula 300 dividido entre el número de cuadros grandes. La respuesta era la a)."
+    },
+    {
+        "q": "¿Qué hallazgo es característico de la fibrilación auricular en el ECG?",
+        "options": ["Ondas P regulares con morfología variable", "Ondas en dientes de sierra", "Ausencia de ondas P y ritmo irregular", "Ritmo regular con QRS ancho"],
+        "correct": 2,
+        "feedbackPos": "Correcto. En FA se pierde la onda P y se observa un ritmo completamente irregular.",
+        "feedbackNeg": "Incorrecto. Las ondas en dientes de sierra corresponden al flutter. La correcta era la c)."
+    },
+    {
+        "q": "¿Cuál es una característica típica del flutter auricular?",
+        "options": ["Ondas P con intervalo PR fijo", "Ondas F con frecuencia auricular de 250-350 lpm", "QRS con eje eléctrico desviado", "Frecuencia ventricular siempre igual a 1:1"],
+        "correct": 1,
+        "feedbackPos": "Correcto. El flutter se caracteriza por ondas F regulares con frecuencia auricular elevada.",
+        "feedbackNeg": "Incorrecto. El flutter no muestra ondas P normales ni eje desviado como hallazgo principal. La respuesta era la b)."
+    },
+    {
+        "q": "¿Cuál es la característica distintiva de la taquicardia intranodal en el ECG?",
+        "options": ["QRS ancho con disociación AV", "Ritmo irregular con ondas P visibles", "QRS estrecho con onda P oculta o negativa tras el QRS", "Ondas F en “dientes de sierra”"],
+        "correct": 2,
+        "feedbackPos": "Correcto. En TSVP el impulso circula por un circuito nodal y la onda P suele estar ausente o cerca del QRS.",
+        "feedbackNeg": "Incorrecto. Las ondas en dientes de sierra son de flutter. La opción correcta era la c)."
+    },
+    {
+        "q": "¿Cuál de los siguientes es un criterio de taquicardia ventricular?",
+        "options": ["Ritmo regular con QRS ancho (>140 ms)", "Onda P seguida de cada QRS", "QRS estrecho con frecuencia <100 lpm", "Presencia de onda delta"],
+        "correct": 0,
+        "feedbackPos": "Correcto. La TV suele presentar QRS ancho y ritmo regular sin relación P-QRS.",
+        "feedbackNeg": "Incorrecto. La onda delta pertenece al síndrome de WPW. La correcta era la a)."
+    },
+    {
+        "q": "¿Qué es un circuito de reentrada a nivel del corazón?",
+        "options": ["Lo que ocurre con la onda delta en el Síndrome de Wolf Parkinson White.", "Lo que pasa cuando tenemos un bloqueo de rama derecha o izquierda.", "El circuito que permite que tras cada latido se genere otro latido nuevo.", "Cuando el impulso eléctrico se queda dando vueltas de forma anómala sobre una estructura cardiaca"],
+        "correct": 3,
+        "feedbackPos": "Correcto. Cuando el impulso eléctrico se queda dando vueltas de forma anómala sobre una estructura cardiaca y genera arritmias por reentrada",
+        "feedbackNeg": "Incorrecto. Cuando el impulso eléctrico se queda dando vueltas de forma anómala sobre una estructura cardiaca y genera arritmias por reentrada"
+    },
+    {
+        "q": "En un paciente con TV monomórfica sostenida, ¿qué tratamiento es de elección si está hemodinámicamente inestable?",
+        "options": ["Amiodarona", "Cardioversión eléctrica sincronizada", "Atropina", "Lidocaína oral"],
+        "correct": 1,
+        "feedbackPos": "Correcto. Si hay inestabilidad, se requiere cardioversión inmediata.",
+        "feedbackNeg": "Incorrecto. La amiodarona puede usarse en pacientes estables. La correcta era la b)."
+    },
+    {
+        "q": "¿Qué derivaciones exploran la cara lateral del corazón?",
+        "options": ["II, III, aVF", "V1, V2", "V5, V6, DI y aVL", "aVR, V1 y V2"],
+        "correct": 2,
+        "feedbackPos": "Correcto. Estas derivaciones observan la cara lateral del ventrículo izquierdo.",
+        "feedbackNeg": "Incorrecto. II, III y aVF exploran la cara inferior. La respuesta correcta era la c)."
+    },
+    {
+        "q": "¿Cuáles son las derivaciones que mejor evidencian un infarto de cara inferior?",
+        "options": ["V1 a V3", "DI y aVL", "II, III y aVF", "V5 a V6"],
+        "correct": 2,
+        "feedbackPos": "Correcto. La cara inferior del corazón se refleja en estas derivaciones.",
+        "feedbackNeg": "Incorrecto. Las precordiales no muestran bien la cara inferior. La correcta era la c)."
+    },
+    {
+        "q": "En el bloqueo AV de segundo grado tipo I (Mobitz I), ¿qué patrón se observa?",
+        "options": ["PR constante con pérdida súbita de QRS", "PR progresivamente más largo hasta que se pierde un QRS", "QRS ancho con bradicardia", "P sin relación con QRS"],
+        "correct": 1,
+        "feedbackPos": "Correcto. Este patrón progresivo es típico del tipo I o Wenckebach.",
+        "feedbackNeg": "Incorrecto. El PR constante con bloque corresponde al tipo II. La correcta era la b)."
+    },
+    {
+        "q": "¿Qué se observa en un bloqueo AV completo?",
+        "options": ["Relación 1:1 entre P y QRS", "Ondas P ausentes", "P y QRS completamente disociados", "PR prolongado pero fijo"],
+        "correct": 2,
+        "feedbackPos": "Correcto. En bloqueo completo, las aurículas y ventrículos laten con sus propios ritmos.",
+        "feedbackNeg": "Incorrecto. Un PR fijo no se ve en bloqueo completo. La opción correcta era la c)."
+    },
+    {
+        "q": "¿Cuál es la duración normal del complejo QRS en milisegundos?",
+        "options": ["40–100 ms", "100–120 ms", "Menor a 120 ms", "Mayor a 160 ms"],
+        "correct": 2,
+        "feedbackPos": "Correcto. Un QRS normal mide menos de 120 ms; si lo supera, se considera ensanchado.",
+        "feedbackNeg": "Incorrecto. El valor límite es 120 ms. La respuesta correcta era la c)."
+    },
+    {
+        "q": "¿Cuál de los siguientes errores puede derivarse directamente de una colocación incorrecta de los electrodos precordiales en un ECG?",
+        "options": ["Diagnóstico de bloqueo AV de segundo grado tipo II", "Alteración en la progresión de la onda R que simule un infarto anterior", "Ondas P negativas en derivaciones inferiores", "Ritmo sinusal con QRS estrecho erróneamente interpretado como fibrilación auricular"],
+        "correct": 1,
+        "feedbackPos": "Correcto. Una colocación incorrecta de los electrodos, especialmente de las derivaciones precordiales, puede alterar la progresión de la onda R y simular un infarto anterior, lo que conlleva un error diagnóstico grave.",
+        "feedbackNeg": "Incorrecto. La progresión anormal de la onda R puede ser consecuencia directa de una mala colocación de los electrodos torácicos. La respuesta correcta era la b)."
+    },
+    {
+        "q": "¿Cuál de los siguientes hallazgos en las derivaciones V1-V2 sugiere una colocación más alta de los electrodos torácicos?",
+        "options": ["Onda P isodifásica en V1 y V2", "Onda P negativa exclusiva en V1", "QRS en forma de rS con T positiva en V2", "Ondas P positivas simétricas en V1 y V2"],
+        "correct": 1,
+        "feedbackPos": "Correcto. La onda P negativa solo en V1 es uno de los signos electrocardiográficos clásicos de colocación alta del electrodo, como se observa en la imagen (figura A).",
+        "feedbackNeg": "Incorrecto. La presencia de una onda P negativa exclusiva en V1 (sin afectación en V2) es altamente sugestiva de colocación alta del electrodo. La respuesta correcta era la b)."
+    },
+    {
+        "q": "¿La siguiente tira de ritmo corresponde a…?",
+        "img": "images/tira1.jpg",
+        "options": ["Bloqueo auriculoventricular de primer grado.", "Bloqueo auriculoventricular de segundo grado tipo I.", "Bloqueo auriculoventricular de segundo grado tipo II.", "Bloqueo auriculoventricular de tercer grado."],
+        "correct": 0,
+        "feedbackPos": "Correcto. Se trata de un ritmo donde todas las ondas P conducen y por eso van seguidas de QRS, pero con un retraso respecto al tiempo normal, por eso el intervalo PR mide más de 0.20 s, 5 mm, de forma constante.",
+        "feedbackNeg": "Incorrecto. Se trata de un Bloqueo auriculoventricular de primer grado, un ritmo donde todas las ondas P conducen y por eso van seguidas de QRS, pero con un retraso respecto al tiempo normal, por eso el intervalo PR mide más de 0.20 s, 5 mm, de forma constante."
+    },
+    {
+        "q": "¿La siguiente tira de ritmo corresponde a…?",
+        "img": "images/tira2.jpg",
+        "options": ["Bloqueo auriculoventricular de primer grado.", "Bloqueo auriculoventricular de segundo grado tipo I.", "Bloqueo auriculoventricular de segundo grado tipo II.", "Bloqueo auriculoventricular de tercer grado."],
+        "correct": 1,
+        "feedbackPos": "Correcto. Se trata de un ritmo donde el intervalo PR se va alargando cada vez más hasta que una onda P no conduce. Entonces se reinicia el ciclo, y la siguiente onda P que lo reinicia se adelanta un poco por lo que tenemos un bloqueo auriculoventricular que es irregular.",
+        "feedbackNeg": "Incorrecto. Se trata de un Bloqueo auriculoventricular de segundo grado tipo I, un ritmo donde el intervalo PR se va alargando cada vez más hasta que una onda P no conduce. Entonces se reinicia el ciclo, y la siguiente onda P que lo reinicia se adelanta un poco por lo que tenemos un bloqueo auriculoventricular que es irregular."
+    },
+    {
+        "q": "¿La siguiente tira de ritmo corresponde a…?",
+        "img": "images/tira3.jpg",
+        "options": ["Bloqueo auriculoventricular de primer grado.", "Bloqueo auriculoventricular de segundo grado tipo I.", "Bloqueo auriculoventricular de segundo grado tipo II.", "Bloqueo auriculoventricular de tercer grado."],
+        "correct": 2,
+        "feedbackPos": "Correcto. Se trata de un ritmo donde hay ondas P que no conducen y ondas P que sí conducen. Las que conducen, tienen un intervalo PR normal.",
+        "feedbackNeg": "Incorrecto. Se trata de un Bloqueo auriculoventricular de segundo grado tipo II, un ritmo donde hay ondas P que no conducen y ondas P que sí conducen. Las que conducen, tienen un intervalo PR normal."
+    },
+    {
+        "q": "¿El siguiente electrocardiograma corresponde a…?",
+        "img": "images/tira4.jpg",
+        "options": ["Bloqueo auriculoventricular de primer grado.", "Bloqueo auriculoventricular de segundo grado tipo I.", "Bloqueo auriculoventricular de segundo grado tipo II.", "Bloqueo auriculoventricular de tercer grado."],
+        "correct": 3,
+        "feedbackPos": "Correcto. Se trata de un ritmo donde ninguna onda P conduce y se presentan ondas P a un ritmo con QRS por otro, que han surgido de un ritmo de escape del ventrículo, no de una conducción normal procedente de la aurícula.",
+        "feedbackNeg": "Incorrecto. Se trata de un Bloqueo auriculoventricular completo, un ritmo donde ninguna onda P conduce y se presentan ondas P a un ritmo con QRS por otro, que han surgido de un ritmo de escape del ventrículo, no de una conducción normal procedente de la aurícula."
+    },
+    {
+        "q": "¿El siguiente electrocardiograma corresponde a…?",
+        "img": "images/tira5.jpg",
+        "options": ["Fibrilación ventricular.", "Taquicardia intranodal.", "Flutter auricular.", "Fibrilación auricular."],
+        "correct": 3,
+        "feedbackPos": "Correcto. Se trata de una fibrilación auricular. Una arritmia de la aurícula con ondas de fibrilación, sin onda P, y con un ritmo ventricular irregularmente irregular.",
+        "feedbackNeg": "Incorrecto. Se trata de una fibrilación auricular. Una arritmia de la aurícula con ondas de fibrilación, sin onda P, y con un ritmo ventricular irregularmente irregular."
+    },
+    {
+        "q": "¿El siguiente electrocardiograma corresponde a…?",
+        "img": "images/tira6.jpg",
+        "options": ["Taquicardia ventricular", "Taquicardia intranodal.", "Flutter auricular.", "Fibrilación auricular."],
+        "correct": 2,
+        "feedbackPos": "Correcto. Se trata de un flutter auricular. Una arritmia de la aurícula en la que el circuito de reentrada genera dientes de sierra. No se ven ondas P.",
+        "feedbackNeg": "Incorrecto. Se trata de un flutter auricular. Una arritmia de la aurícula en la que el circuito de reentrada genera dientes de sierra. No se ven ondas P."
+    },
+    {
+        "q": "¿El siguiente electrocardiograma corresponde a…?",
+        "img": "images/tira7.jpg",
+        "options": ["Taquicardia ventricular", "Taquicardia intranodal.", "Flutter auricular.", "Fibrilación auricular."],
+        "correct": 1,
+        "feedbackPos": "Correcto. Se trata de una Taquicardia intranodal. Una arritmia que se produce por un circuito de reentrada en el nodo auriculoventricular. Es un ritmo regular en el que no se ven ondas P o están detrás del QRS negativas.",
+        "feedbackNeg": "Incorrecto. Se trata de una Taquicardia intranodal. Una arritmia que se produce por un circuito de reentrada en el nodo auriculoventricular. Es un ritmo regular en el que no se ven ondas P o están detrás del QRS negativas."
+    },
+    {
+        "q": "¿La siguiente tira de ritmo corresponde a…?",
+        "img": "images/tira8.jpg",
+        "options": ["Taquicardia ventricular polimórfica", "Fibrilación ventricular", "Flutter auricular.", "Fibrilación auricular."],
+        "correct": 0,
+        "feedbackPos": "Correcto. Se trata de una Taquicardia ventricular polimórfica. Una arritmia que se produce en el ventrículo por lo que tiene QRS ancho, pero en este caso no es monomórfica dado que los QRS cambian de forma.",
+        "feedbackNeg": "Incorrecto. Se trata de una Taquicardia ventricular polimórfica. Una arritmia que se produce en el ventrículo por lo que tiene QRS ancho, pero en este caso no es monomórfica dado que los QRS cambian de forma."
+    },
+    {
+        "q": "¿La siguiente tira de ritmo corresponde a…?",
+        "img": "images/tira9.jpg",
+        "options": ["Taquicardia ventricular polimórfica", "Fibrilación ventricular", "Flutter auricular.", "Fibrilación auricular."],
+        "correct": 1,
+        "feedbackPos": "Correcto. Se trata de una Fibrilación ventricular. Una arritmia que se produce en el ventrículo en la que hay una actividad eléctrica caótica y en la que no se diferencian ondas, solo la fibrilación.",
+        "feedbackNeg": "Incorrecto. Se trata de una Fibrilación ventricular. Una arritmia que se produce en el ventrículo en la que hay una actividad eléctrica caótica y en la que no se diferencian ondas, solo la fibrilación."
+    },
+    {
+        "q": "¿La siguiente tira de ritmo corresponde a…?",
+        "img": "images/tira10.jpg",
+        "options": ["Taquicardia ventricular.", "Fibrilación ventricular.", "Torsión de puntas.", "Fibrilación auricular."],
+        "correct": 2,
+        "feedbackPos": "Correcto. Se trata de una Torsión de puntas. Una arritmia que se produce en el ventrículo en la que hay QRS anchos, pero cuyas puntas oscilan hacia arriba o hacia abajo agrupadas. Es un tipo concreto de taquicardia ventricular.",
+        "feedbackNeg": "Incorrecto. Se trata de una Torsión de puntas. Una arritmia que se produce en el ventrículo en la que hay QRS anchos, pero cuyas puntas oscilan hacia arriba o hacia abajo agrupadas. Es un tipo concreto de taquicardia ventricular."
+    },
+    {
+        "q": "¿La siguiente tira de ritmo en un paciente real corresponde a…?",
+        "img": "images/tira11.jpg",
+        "options": ["Bradicardia", "Taquicardia", "Actividad eléctrica sin pulso.", "No se podría definir sin saber si el paciente tiene pulso o no."],
+        "correct": 3,
+        "feedbackPos": "Correcto. No se podría definir sin saber si el paciente tiene pulso o no. Es un ritmo ordenado, en este caso una bradicardia sinusal, pero es necesario comprobar el pulso del paciente. Si tiene pulso es bradicardia. Si no tiene pulso se trataría de una actividad eléctrica sin pulso.",
+        "feedbackNeg": "Incorrecto. No se podría definir sin saber si el paciente tiene pulso o no. Es un ritmo ordenado, en este caso una bradicardia sinusal, pero es necesario comprobar el pulso del paciente. Si tiene pulso es bradicardia. Si no tiene pulso se trataría de una actividad eléctrica sin pulso."
+    }
+]
